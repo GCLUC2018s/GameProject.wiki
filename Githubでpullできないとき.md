@@ -4,6 +4,7 @@ GithubでPullできないぞ？って思ったら確認すること・・・・
 
 
 エラーメッセージを確認してみて。
+
 Please commit your changes or stash them before you merge.
 Aborting
 
